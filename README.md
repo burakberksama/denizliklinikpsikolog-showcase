@@ -19,24 +19,22 @@ Denizli'deki yüz yüze terapi hizmetlerinin yanı sıra, tüm Türkiye ve yurt 
 ## 📸 Ekran Görüntüleri
 
 ### Ana Sayfa
-![Ana Sayfa Desktop](screenshots/homepage-desktop.png)
+![Ana Sayfa](screenshots/homepage-desktop.png)
 
 ### Hizmetler
 ![Hizmetler](screenshots/services-page.png)
 
+### Hizmet Detayı
+![Hizmet Detayı](screenshots/service-detail.png)
+
 ### Blog
 ![Blog](screenshots/blog-page.png)
-
-### Danışan Memnuniyeti
-![Danışan Memnuniyeti](screenshots/testimonials-page.png)
 
 ### İletişim
 ![İletişim](screenshots/contact-page.png)
 
-### Admin Panel
-![Admin Dashboard](screenshots/admin-dashboard.png)
+### Admin Paneli — Blog Yönetimi
 ![Admin Blog](screenshots/admin-blog.png)
-![Admin Yorumlar](screenshots/admin-testimonials.png)
 
 ---
 
@@ -46,10 +44,15 @@ Denizli'deki yüz yüze terapi hizmetlerinin yanı sıra, tüm Türkiye ve yurt 
 Bir psikolog web sitesinin ilk anda huzur ve güven vermesi gerektiğine inandım. Renk paleti olarak doğadan ilham alan yumuşak yeşil tonları, krem arka planlar ve zarif tipografi tercih ettim. Her sayfa gereksiz karmaşadan uzak, temiz ve odaklanmış bir deneyim sunacak şekilde tasarlandı. Tüm sayfalar mobil, tablet ve masaüstü cihazlarda kusursuz şekilde çalışıyor.
 
 ### 🔧 Admin Paneli
-Site sahibinin teknik bilgiye ihtiyaç duymadan içeriklerini yönetebilmesi en büyük önceliğimdi. Filament ile oluşturduğum admin paneli sayesinde blog yazıları, hizmet sayfaları, sıkça sorulan sorular ve danışan yorumları birkaç tıklamayla yönetilebiliyor.
+Site sahibinin teknik bilgiye ihtiyaç duymadan içeriklerini yönetebilmesi en büyük önceliğimdi. Filament ile oluşturduğum admin paneli sayesinde blog yazıları, hizmet sayfaları, sıkça sorulan sorular ve gelen mesajlar birkaç tıklamayla yönetilebiliyor.
 
-### 💬 Danışan Yorum Sistemi
-Projenin en özenli bölümlerinden biri oldu. Danışanlar siteyi ziyaret edip deneyimlerini paylaşabiliyor, yıldız puanı verebiliyor ve hangi hizmetten faydalandıklarını belirtebiliyor. Her yorum önce admin panelinde inceleniyor, uygun görülenler onaylanarak sitede gösteriliyor. Böylece hem gerçek geri bildirimler toplanıyor hem de içerik kalitesi kontrol altında tutuluyor.
+### 🔒 Sağlık Alanına Uygun Gizlilik ve Mevzuat
+Sağlık hizmeti veren bir sitede ziyaretçinin güveni ve yasal uyum, tasarım kadar önemli. Bu yüzden:
+
+- **Danışan yorumu ve başarı iddiası yok.** Türkiye'de sağlık hizmetlerinin tanıtımına ilişkin kurallar göz önünde bulundurularak danışan yorumları ve "mutlu danışan" sayıları siteden kaldırıldı; içerik bilgilendirme odaklı tutuldu.
+- **Analitik yalnızca onayla.** Google Analytics, ziyaretçi çerez bildiriminde "Kabul Et" demedikçe hiç yüklenmiyor. Onay verilse bile reklam amaçlı sinyaller (consent mode) kapalı.
+- **Harita tıklayınca yükleniyor.** Google Haritalar ziyaretçi "Haritayı göster"e basana kadar sayfaya gömülmüyor; böylece onay olmadan üçüncü tarafa istek gitmiyor.
+- **Formda sağlık verisi istenmiyor.** İletişim formu, sağlık durumuyla ilgili ayrıntı yazılmamasını açıkça hatırlatıyor ve KVKK aydınlatma metnine bağlanıyor. E-posta alanı isteğe bağlı.
 
 ### 📝 Blog Sistemi
 SEO açısından kritik olan blog bölümü, uzmanlık alanındaki bilgilerin danışanlarla ve potansiyel ziyaretçilerle paylaşılmasına olanak tanıyor. Her blog yazısı için özel SEO meta etiketleri, Open Graph bilgileri ve otomatik sitemap entegrasyonu mevcut.
@@ -68,7 +71,7 @@ Performans tarafında görseller WebP formatına dönüştürüldü, Gzip sıkı
 
 | Alan | Teknoloji |
 |------|-----------|
-| Backend | Laravel 13, PHP 8.5 |
+| Backend | Laravel 13, PHP 8.3+ |
 | Frontend | Tailwind CSS 4, Alpine.js 3 |
 | Admin Panel | Filament 5.5 |
 | Veritabanı | MySQL 8 |
@@ -81,13 +84,12 @@ Performans tarafında görseller WebP formatına dönüştürüldü, Gzip sıkı
 
 ## 📋 Site Sayfaları
 
-- **Ana Sayfa** — Hero section, hizmet tanıtımları, hakkında özet, danışan yorumları, blog önizleme, SSS
+- **Ana Sayfa** — Hero section, hizmet tanıtımları, hakkında özet, blog önizleme, SSS
 - **Hakkımda** — Psikolog hakkında detaylı bilgi ve kariyer geçmişi
 - **Hizmetler** — 6 farklı terapi hizmeti (Bireysel, Çift, Oyun, Çocuk-Ergen, Online, Kaygı-Panik)
 - **Blog** — SEO destekli blog yazıları
-- **Danışan Memnuniyeti** — Onay mekanizmalı yorum sistemi + yorum formu
 - **S.S.S** — Sıkça sorulan sorular (accordion yapısında)
-- **İletişim** — AJAX form, Google Maps, çalışma saatleri, WhatsApp entegrasyonu
+- **İletişim** — AJAX form, tıklayınca yüklenen harita, çalışma saatleri, WhatsApp entegrasyonu
 - **Gizlilik & KVKK** — Yasal uyumluluk sayfaları
 
 ---
@@ -106,24 +108,21 @@ Performans tarafında görseller WebP formatına dönüştürüldü, Gzip sıkı
 
 ## 💻 Teknik Detaylar
 
-### Yorum Onay Mekanizması
+### Onaya Bağlı Analitik
 
-Siteden gelen yorumlar doğrudan yayınlanmaz. Her yorum "beklemede" statüsüyle veritabanına kaydedilir, admin panelinde incelendikten sonra onaylanır veya reddedilir.
+Analitik betiği sayfaya baştan eklenmiyor; yalnızca ziyaretçi onay verdiğinde yükleniyor.
 
-```php
-// Siteden gelen yorum — otomatik olarak beklemede
-$validated['status'] = Testimonial::STATUS_PENDING;
-$validated['source'] = Testimonial::SOURCE_WEBSITE;
-$validated['is_active'] = false;
-```
-
-```php
-// Admin panelde bekleyen yorum sayısı badge olarak gösteriliyor
-public static function getNavigationBadge(): ?string
-{
-    $count = Testimonial::pending()->count();
-    return $count > 0 ? (string) $count : null;
-}
+```js
+window.loadAnalytics = function () {
+    if (window.analyticsLoaded) return;
+    window.analyticsLoaded = true;
+    // ... gtag betiği burada eklenir
+    gtag('consent', 'default', {
+        analytics_storage: 'granted',
+        ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    });
+};
+if (localStorage.getItem('cookieConsent') === 'accepted') window.loadAnalytics();
 ```
 
 ### SEO Dostu Türkçe Route Yapısı
@@ -131,8 +130,6 @@ public static function getNavigationBadge(): ?string
 ```php
 Route::get('/hizmetler/{slug}', [ServiceController::class, 'show']);
 Route::get('/blog/{slug}', [BlogController::class, 'show']);
-Route::get('/danisan-memnuniyeti', [TestimonialController::class, 'index']);
-Route::post('/danisan-memnuniyeti', [TestimonialController::class, 'store']);
 ```
 
 ### Global Veri Yönetimi
